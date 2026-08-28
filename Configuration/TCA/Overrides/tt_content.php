@@ -1,3 +1,6 @@
+<?php
+defined('TYPO3') or die('Access denied.');
+
 \TYPO3\CMS\Core\Utility\GeneralUtility::makeInstance(\B13\Container\Tca\Registry::class)->configureContainer(
 	(
 		new \B13\Container\Tca\ContainerConfiguration(
